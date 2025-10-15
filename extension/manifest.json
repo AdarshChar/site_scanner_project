@@ -1,0 +1,14 @@
+{
+    
+  "manifest_version": 3,
+  "name": "I love Frqzy <3",
+  "version": "1.0",
+  "description": "Scans the current website for basic security issues.",
+  "permissions": ["activeTab", "scripting", ""],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icon.png"
+  },
+  "host_permissions": ["<all_urls>"]
+  
+}
